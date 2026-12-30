@@ -19,9 +19,8 @@
         <span class="logo-text">BEAUTE-DE-DAHNY</span>
       </a>
       <nav class="nav-links" id="navLinks">
-        <a href="#catalog" class="btn btn-nav-pill">Catalog</a>
+        <a href="#services" class="btn btn-nav-pill">Price List</a>
         <a href="#gallery" class="btn btn-nav-pill">Gallery</a>
-        <a href="#services">Price List</a>
         <a href="#about">About</a>
         <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
       </nav>
@@ -42,84 +41,8 @@
       </p>
       <div class="hero-actions">
         <a href="#booking" class="btn btn-primary">Book Appointment</a>
-        <a href="#catalog" class="btn btn-outline">Shop Catalog</a>
+        <a href="#services" class="btn btn-outline">View Price List</a>
         <a href="#gallery" class="btn btn-outline">View Gallery</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Featured Catalog (Multi-Select Enabled) -->
-  <section id="catalog" class="section bg-pink-soft">
-    <div class="container">
-      <div class="section-header">
-        <p class="eyebrow">WhatsApp Catalog</p>
-        <h2>Featured Nail Sets</h2>
-        <p class="section-note">Tap "+" on one or more styles to add them to your booking cart.</p>
-      </div>
-
-      <div class="catalog-grid">
-        <div class="catalog-card">
-          <div class="catalog-info">
-            <h3>Press on nail</h3>
-            <p class="catalog-sub">Gel polish</p>
-            <p class="catalog-price">₦10,000 <span class="old-price">₦12,000</span></p>
-          </div>
-          <button class="btn-plus book-service" data-service="Press on nail - Gel polish (₦10,000)" aria-label="Select Press on nail">+</button>
-        </div>
-
-        <div class="catalog-card">
-          <div class="catalog-info">
-            <h3>Long nails</h3>
-            <p class="catalog-sub">Gel</p>
-            <p class="catalog-price">₦10,000</p>
-          </div>
-          <button class="btn-plus book-service" data-service="Long nails - Gel (₦10,000)" aria-label="Select Long gel nails">+</button>
-        </div>
-
-        <div class="catalog-card">
-          <div class="catalog-info">
-            <h3>Gel toe nails</h3>
-            <p class="catalog-sub">Toe Nails</p>
-            <p class="catalog-price">₦5,000</p>
-          </div>
-          <button class="btn-plus book-service" data-service="Gel toe nails (₦5,000)" aria-label="Select Gel toe nails">+</button>
-        </div>
-
-        <div class="catalog-card">
-          <div class="catalog-info">
-            <h3>Nail art design</h3>
-            <p class="catalog-sub">Acrylic and gel</p>
-            <p class="catalog-price">₦15,000</p>
-          </div>
-          <button class="btn-plus book-service" data-service="Nail art design - Acrylic and gel (₦15,000)" aria-label="Select Nail art design">+</button>
-        </div>
-
-        <div class="catalog-card">
-          <div class="catalog-info">
-            <h3>Short nails</h3>
-            <p class="catalog-sub">Acrylic and gel</p>
-            <p class="catalog-price">₦12,000</p>
-          </div>
-          <button class="btn-plus book-service" data-service="Short nails - Acrylic and gel (₦12,000)" aria-label="Select Short nails">+</button>
-        </div>
-
-        <div class="catalog-card">
-          <div class="catalog-info">
-            <h3>Long nails</h3>
-            <p class="catalog-sub">Acrylic nails</p>
-            <p class="catalog-price">₦20,000</p>
-          </div>
-          <button class="btn-plus book-service" data-service="Long nails - Acrylic nails (₦20,000)" aria-label="Select Long acrylic nails">+</button>
-        </div>
-
-        <div class="catalog-card">
-          <div class="catalog-info">
-            <h3>Acrylic nails</h3>
-            <p class="catalog-sub">Plain nails</p>
-            <p class="catalog-price">₦10,000</p>
-          </div>
-          <button class="btn-plus book-service" data-service="Acrylic nails - Plain nails (₦10,000)" aria-label="Select Plain acrylic nails">+</button>
-        </div>
       </div>
     </div>
   </section>
@@ -244,6 +167,10 @@
             <div class="list-item">
               <span>Basic pedicure</span>
               <button class="price-chip book-service" data-service="Basic pedicure (₦7,000)">₦7,000</button>
+            </div>
+            <div class="list-item">
+              <span>Male manicure</span>
+              <button class="price-chip book-service" data-service="Male manicure (₦5,000)">₦5,000</button>
             </div>
             <div class="list-item">
               <span>Gel polish</span>
@@ -383,6 +310,27 @@
             <span>LONG GEL NAILS</span>
           </div>
         </div>
+
+        <div class="gallery-item">
+          <img src="images/press-on-nails.jpg" alt="Press On Nails by Beaute-De-Dahny" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span>PRESS ON NAILS</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/pedicure.jpg" alt="Pedicure by Beaute-De-Dahny" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span>PEDICURE</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/male-manicure.jpg" alt="Male manicure by Beaute-De-Dahny" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span>MALE MANICURE</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -426,7 +374,7 @@
             <button type="button" id="clearCart" class="clear-cart-btn">Clear all</button>
           </div>
           <div id="selectedList" class="selected-list">
-            <p class="empty-cart">No items selected yet. Tap "+" on catalog items, price chips, or tick boxes below.</p>
+            <p class="empty-cart">No items selected yet. Tap any price chip above or tick boxes below.</p>
           </div>
           <div class="cart-total">
             <span>Estimated Total:</span>
@@ -448,15 +396,6 @@
         <div class="form-group">
           <label>Tick All Services You Want</label>
           <div class="checkbox-services" id="checkboxServices">
-            <div class="checkbox-group-title">Featured Catalog</div>
-            <label class="checkbox-item"><input type="checkbox" value="Press on nail - Gel polish (₦10,000)" /> Press on nail - Gel polish (₦10,000)</label>
-            <label class="checkbox-item"><input type="checkbox" value="Long nails - Gel (₦10,000)" /> Long nails - Gel (₦10,000)</label>
-            <label class="checkbox-item"><input type="checkbox" value="Gel toe nails (₦5,000)" /> Gel toe nails (₦5,000)</label>
-            <label class="checkbox-item"><input type="checkbox" value="Nail art design - Acrylic and gel (₦15,000)" /> Nail art design - Acrylic and gel (₦15,000)</label>
-            <label class="checkbox-item"><input type="checkbox" value="Short nails - Acrylic and gel (₦12,000)" /> Short nails - Acrylic and gel (₦12,000)</label>
-            <label class="checkbox-item"><input type="checkbox" value="Long nails - Acrylic nails (₦20,000)" /> Long nails - Acrylic nails (₦20,000)</label>
-            <label class="checkbox-item"><input type="checkbox" value="Acrylic nails - Plain nails (₦10,000)" /> Acrylic nails - Plain nails (₦10,000)</label>
-
             <div class="checkbox-group-title">Gel Nails (Plain)</div>
             <label class="checkbox-item"><input type="checkbox" value="Gel Nails (Plain) - Short (₦6,000)" /> Short (₦6,000)</label>
             <label class="checkbox-item"><input type="checkbox" value="Gel Nails (Plain) - Medium (₦8,000)" /> Medium (₦8,000)</label>
@@ -480,6 +419,7 @@
 
             <div class="checkbox-group-title">Pedicure & Toe Set</div>
             <label class="checkbox-item"><input type="checkbox" value="Basic pedicure (₦7,000)" /> Basic pedicure (₦7,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Male manicure (₦5,000)" /> Male pedicure (₦5,000)</label>
             <label class="checkbox-item"><input type="checkbox" value="Toe Nails - Gel polish (₦2,000)" /> Gel polish (₦2,000)</label>
             <label class="checkbox-item"><input type="checkbox" value="Big toe fixing (₦3,000)" /> Big toe fixing (₦3,000)</label>
             <label class="checkbox-item"><input type="checkbox" value="All toes fixing (₦4,000)" /> All toes fixing (₦4,000)</label>
