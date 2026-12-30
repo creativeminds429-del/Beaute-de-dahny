@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BEAUTE-DE-DAHNY | Nails • Beauty • Confidence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="logo-wrap">
+        <img src="images/logo.jpg" alt="Beaute-De-Dahny Logo" class="nav-logo" />
+        <span class="logo-text">BEAUTE-DE-DAHNY</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#catalog" class="btn btn-nav-pill">Catalog</a>
+        <a href="#gallery" class="btn btn-nav-pill">Gallery</a>
+        <a href="#services">Price List</a>
+        <a href="#about">About</a>
+        <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <p class="eyebrow">Nails • Beauty • Confidence</p>
+      <h1 class="brand-hero-title">BEAUTE-DE-DAHNY</h1>
+      <p class="hero-tagline">Let Your Nails Do The Talking</p>
+      <p class="hero-sub">
+        38 Olatilewa Street, Surulere, Lagos — Custom gel sets, acrylics, BIAB, toe nails, pedicures & press-on nails crafted with care.
+      </p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn btn-primary">Book Appointment</a>
+        <a href="#catalog" class="btn btn-outline">Shop Catalog</a>
+        <a href="#gallery" class="btn btn-outline">View Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Catalog (Multi-Select Enabled) -->
+  <section id="catalog" class="section bg-pink-soft">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">WhatsApp Catalog</p>
+        <h2>Featured Nail Sets</h2>
+        <p class="section-note">Tap "+" on one or more styles to add them to your booking cart.</p>
+      </div>
+
+      <div class="catalog-grid">
+        <div class="catalog-card">
+          <div class="catalog-info">
+            <h3>Press on nail</h3>
+            <p class="catalog-sub">Gel polish</p>
+            <p class="catalog-price">₦10,000 <span class="old-price">₦12,000</span></p>
+          </div>
+          <button class="btn-plus book-service" data-service="Press on nail - Gel polish (₦10,000)" aria-label="Select Press on nail">+</button>
+        </div>
+
+        <div class="catalog-card">
+          <div class="catalog-info">
+            <h3>Long nails</h3>
+            <p class="catalog-sub">Gel</p>
+            <p class="catalog-price">₦10,000</p>
+          </div>
+          <button class="btn-plus book-service" data-service="Long nails - Gel (₦10,000)" aria-label="Select Long gel nails">+</button>
+        </div>
+
+        <div class="catalog-card">
+          <div class="catalog-info">
+            <h3>Gel toe nails</h3>
+            <p class="catalog-sub">Toe Nails</p>
+            <p class="catalog-price">₦5,000</p>
+          </div>
+          <button class="btn-plus book-service" data-service="Gel toe nails (₦5,000)" aria-label="Select Gel toe nails">+</button>
+        </div>
+
+        <div class="catalog-card">
+          <div class="catalog-info">
+            <h3>Nail art design</h3>
+            <p class="catalog-sub">Acrylic and gel</p>
+            <p class="catalog-price">₦15,000</p>
+          </div>
+          <button class="btn-plus book-service" data-service="Nail art design - Acrylic and gel (₦15,000)" aria-label="Select Nail art design">+</button>
+        </div>
+
+        <div class="catalog-card">
+          <div class="catalog-info">
+            <h3>Short nails</h3>
+            <p class="catalog-sub">Acrylic and gel</p>
+            <p class="catalog-price">₦12,000</p>
+          </div>
+          <button class="btn-plus book-service" data-service="Short nails - Acrylic and gel (₦12,000)" aria-label="Select Short nails">+</button>
+        </div>
+
+        <div class="catalog-card">
+          <div class="catalog-info">
+            <h3>Long nails</h3>
+            <p class="catalog-sub">Acrylic nails</p>
+            <p class="catalog-price">₦20,000</p>
+          </div>
+          <button class="btn-plus book-service" data-service="Long nails - Acrylic nails (₦20,000)" aria-label="Select Long acrylic nails">+</button>
+        </div>
+
+        <div class="catalog-card">
+          <div class="catalog-info">
+            <h3>Acrylic nails</h3>
+            <p class="catalog-sub">Plain nails</p>
+            <p class="catalog-price">₦10,000</p>
+          </div>
+          <button class="btn-plus book-service" data-service="Acrylic nails - Plain nails (₦10,000)" aria-label="Select Plain acrylic nails">+</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Price List Section -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Menu & Pricing</p>
+        <h2>Full Price List</h2>
+        <p class="section-note">Tap any price below to add or remove it from your booking cart. <strong>NOTE: These are all base prices.</strong></p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All Services</button>
+        <button class="filter-btn" data-filter="gel">Gel Nails</button>
+        <button class="filter-btn" data-filter="acrylic">Acrylic Nails</button>
+        <button class="filter-btn" data-filter="biab">BIAB</button>
+        <button class="filter-btn" data-filter="toes">Pedicure & Toes</button>
+        <button class="filter-btn" data-filter="addons">Add-Ons</button>
+        <button class="filter-btn" data-filter="training">Training</button>
+      </div>
+
+      <div class="menu-grid" id="servicesGrid">
+        <!-- Gel Nails (Plain) -->
+        <div class="menu-card" data-category="gel">
+          <div class="menu-card-header">
+            <h3>Gel Nails (Plain)</h3>
+            <span class="badge">Base prices</span>
+          </div>
+          <div class="simple-list">
+            <div class="list-item">
+              <span>Short</span>
+              <button class="price-chip book-service" data-service="Gel Nails (Plain) - Short (₦6,000)">₦6,000</button>
+            </div>
+            <div class="list-item">
+              <span>Medium</span>
+              <button class="price-chip book-service" data-service="Gel Nails (Plain) - Medium (₦8,000)">₦8,000</button>
+            </div>
+            <div class="list-item">
+              <span>Long</span>
+              <button class="price-chip book-service" data-service="Gel Nails (Plain) - Long (₦10,000)">₦10,000</button>
+            </div>
+            <div class="list-item">
+              <span>XL</span>
+              <button class="price-chip book-service" data-service="Gel Nails (Plain) - XL (₦12,000)">₦12,000</button>
+            </div>
+            <div class="list-item">
+              <span>XXL</span>
+              <button class="price-chip book-service" data-service="Gel Nails (Plain) - XXL (₦15,000)">₦15,000</button>
+            </div>
+            <div class="list-item">
+              <span>Gel on natural nails</span>
+              <button class="price-chip book-service" data-service="Gel on natural nails (₦2,000)">₦2,000</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Acrylic Nails (Plain) -->
+        <div class="menu-card" data-category="acrylic">
+          <div class="menu-card-header">
+            <h3>Acrylic Nails (Plain)</h3>
+            <span class="badge">Base prices</span>
+          </div>
+          <div class="simple-list">
+            <div class="list-item">
+              <span>Short</span>
+              <button class="price-chip book-service" data-service="Acrylic Nails (Plain) - Short (₦10,000)">₦10,000</button>
+            </div>
+            <div class="list-item">
+              <span>Medium</span>
+              <button class="price-chip book-service" data-service="Acrylic Nails (Plain) - Medium (₦13,000)">₦13,000</button>
+            </div>
+            <div class="list-item">
+              <span>Long</span>
+              <button class="price-chip book-service" data-service="Acrylic Nails (Plain) - Long (₦15,000)">₦15,000</button>
+            </div>
+            <div class="list-item">
+              <span>XL</span>
+              <button class="price-chip book-service" data-service="Acrylic Nails (Plain) - XL (₦18,000)">₦18,000</button>
+            </div>
+            <div class="list-item">
+              <span>XXL</span>
+              <button class="price-chip book-service" data-service="Acrylic Nails (Plain) - XXL (₦22,000)">₦22,000</button>
+            </div>
+            <div class="list-item">
+              <span>Nail wrap</span>
+              <button class="price-chip book-service" data-service="Nail wrap (₦8,000)">₦8,000</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- BIAB (Plain) -->
+        <div class="menu-card" data-category="biab">
+          <div class="menu-card-header">
+            <h3>BIAB (Plain)</h3>
+            <span class="badge">Base prices</span>
+          </div>
+          <div class="simple-list">
+            <div class="list-item">
+              <span>Overlay</span>
+              <button class="price-chip book-service" data-service="BIAB (Plain) - Overlay (₦8,000)">₦8,000</button>
+            </div>
+            <div class="list-item">
+              <span>Short extensions</span>
+              <button class="price-chip book-service" data-service="BIAB (Plain) - Short extensions (₦10,000)">₦10,000</button>
+            </div>
+            <div class="list-item">
+              <span>Medium extensions</span>
+              <button class="price-chip book-service" data-service="BIAB (Plain) - Medium extensions (₦12,000)">₦12,000</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pedicure & Toe Set -->
+        <div class="menu-card" data-category="toes">
+          <div class="menu-card-header">
+            <h3>Pedicure & Toe Set</h3>
+            <span class="badge">Base prices</span>
+          </div>
+          <div class="simple-list">
+            <div class="list-item">
+              <span>Basic pedicure</span>
+              <button class="price-chip book-service" data-service="Basic pedicure (₦7,000)">₦7,000</button>
+            </div>
+            <div class="list-item">
+              <span>Gel polish</span>
+              <button class="price-chip book-service" data-service="Toe Nails - Gel polish (₦2,000)">₦2,000</button>
+            </div>
+            <div class="list-item">
+              <span>Big toe fixing</span>
+              <button class="price-chip book-service" data-service="Big toe fixing (₦3,000)">₦3,000</button>
+            </div>
+            <div class="list-item">
+              <span>All toes fixing</span>
+              <button class="price-chip book-service" data-service="All toes fixing (₦4,000)">₦4,000</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Add On Services -->
+        <div class="menu-card" data-category="addons">
+          <div class="menu-card-header">
+            <h3>Add On Services</h3>
+            <span class="badge">Base prices</span>
+          </div>
+          <div class="simple-list">
+            <div class="list-item">
+              <span>Soak off (acrylic)</span>
+              <button class="price-chip book-service" data-service="Soak off - Acrylic (₦4,000)">₦4,000</button>
+            </div>
+            <div class="list-item">
+              <span>Press on fixing</span>
+              <button class="price-chip book-service" data-service="Press on fixing (₦2,000)">₦2,000</button>
+            </div>
+            <div class="list-item">
+              <span>Acrylic refill</span>
+              <button class="price-chip book-service" data-service="Acrylic refill (₦5,000)">₦5,000</button>
+            </div>
+            <div class="list-item">
+              <span>Custom made press-ons</span>
+              <button class="price-chip book-service" data-service="Custom made press-ons (₦8,000 upward)">₦8,000 upward</button>
+            </div>
+            <div class="list-item">
+              <span>Home service</span>
+              <button class="price-chip book-service" data-service="Home service (On request)">On request</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Training -->
+        <div class="menu-card" data-category="training">
+          <div class="menu-card-header">
+            <h3>Training</h3>
+            <span class="badge">Hands-on mentorship</span>
+          </div>
+          <div class="simple-list">
+            <div class="list-item">
+              <span>3 months training</span>
+              <button class="price-chip book-service" data-service="Training - 3 months (₦150,000)">₦150,000</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="section-note" style="text-align: center; margin-top: 1.5rem;">
+        <strong>NOTE:</strong> These are all base prices. Final cost may vary based on design complexity.
+      </p>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+       <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/biab-extension.jpg" alt="BIAB With Extension by Beaute-De-Dahny" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span>BIAB WITH EXTENSION</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/medium-acrylic.jpg" alt="Medium Acrylic Nails by Beaute-De-Dahny" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span>MEDIUM ACRYLIC NAILS</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/long-acrylic.jpg" alt="Long Acrylic Nails by Beaute-De-Dahny" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span>LONG ACRYLIC NAILS</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/acrylic-toes.jpg" alt="Acrylic On Toes by Beaute-De-Dahny" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span>ACRYLIC ON TOES</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/biab-natural.jpg" alt="BIAB On Natural Nails by Beaute-De-Dahny" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span>BIAB ON NATURAL NAILS</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/short-gel.jpg" alt="Short Gel Nails by Beaute-De-Dahny" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span>SHORT GEL NAILS</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/plain-gel.jpg" alt="Plain Gel Nails by Beaute-De-Dahny" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span>PLAIN GEL NAILS</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/gel-toes.jpg" alt="Gel On Toes by Beaute-De-Dahny" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span>GEL ON TOES</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="images/long-gel.jpg" alt="Long Gel Nails by Beaute-De-Dahny" class="gallery-img" />
+          <div class="gallery-overlay">
+            <span>LONG GEL NAILS</span>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <!-- About & Contact -->
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div>
+        <p class="eyebrow">About Beaute-De-Dahny</p>
+        <h2>Nails • Beauty • Confidence</h2>
+        <p>
+          At Beaute-De-Dahny, every appointment is built around clean cuticle prep, sanitized tools, and custom finishes designed to make your hands and feet stand out.
+        </p>
+        <p>
+          Located in Surulere, Lagos, we also offer custom press-on sets and hands-on nail tech training.
+        </p>
+        <a href="https://wa.me/2349074256571" target="_blank" class="btn btn-outline btn-sm" style="margin-top: 1.25rem;">Chat on WhatsApp</a>
+      </div>
+      <div class="about-card">
+        <h3>Studio Details</h3>
+        <p><strong>Address:</strong> 38 Olatilewa Street, Surulere, Lagos</p>
+        <p><strong>WhatsApp:</strong> +234 907 425 6571</p>
+        <p><strong>Note:</strong> Final prices may vary slightly based on design complexity.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="booking" class="section bg-pink-blush">
+    <div class="container">
+      <div class="section-header">
+        <p class="eyebrow">Reserve Your Spot</p>
+        <h2>Book an Appointment</h2>
+      </div>
+
+      <form id="bookingForm" class="booking-form">
+        <!-- Selected Items Cart Display -->
+        <div class="selected-cart" id="selectedCart">
+          <div class="cart-header">
+            <span class="cart-title">Selected Services (<span id="selectedCount">0</span>)</span>
+            <button type="button" id="clearCart" class="clear-cart-btn">Clear all</button>
+          </div>
+          <div id="selectedList" class="selected-list">
+            <p class="empty-cart">No items selected yet. Tap "+" on catalog items, price chips, or tick boxes below.</p>
+          </div>
+          <div class="cart-total">
+            <span>Estimated Total:</span>
+            <strong id="selectedTotal">₦0</strong>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="clientName">Full Name</label>
+            <input type="text" id="clientName" required placeholder="e.g. Tolu Adeyemi" />
+          </div>
+          <div class="form-group">
+            <label for="clientPhone">Your Phone / WhatsApp Number</label>
+            <input type="tel" id="clientPhone" required placeholder="e.g. 08012345678" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Tick All Services You Want</label>
+          <div class="checkbox-services" id="checkboxServices">
+            <div class="checkbox-group-title">Gel Nails (Plain)</div>
+            <label class="checkbox-item"><input type="checkbox" value="Gel Nails (Plain) - Short (₦6,000)" /> Short (₦6,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Gel Nails (Plain) - Medium (₦8,000)" /> Medium (₦8,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Gel Nails (Plain) - Long (₦10,000)" /> Long (₦10,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Gel Nails (Plain) - XL (₦12,000)" /> XL (₦12,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Gel Nails (Plain) - XXL (₦15,000)" /> XXL (₦15,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Gel on natural nails (₦2,000)" /> Gel on natural nails (₦2,000)</label>
+
+            <div class="checkbox-group-title">Acrylic Nails (Plain)</div>
+            <label class="checkbox-item"><input type="checkbox" value="Acrylic Nails (Plain) - Short (₦10,000)" /> Short (₦10,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Acrylic Nails (Plain) - Medium (₦13,000)" /> Medium (₦13,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Acrylic Nails (Plain) - Long (₦15,000)" /> Long (₦15,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Acrylic Nails (Plain) - XL (₦18,000)" /> XL (₦18,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Acrylic Nails (Plain) - XXL (₦22,000)" /> XXL (₦22,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Nail wrap (₦8,000)" /> Nail wrap (₦8,000)</label>
+
+            <div class="checkbox-group-title">BIAB (Plain)</div>
+            <label class="checkbox-item"><input type="checkbox" value="BIAB (Plain) - Overlay (₦8,000)" /> Overlay (₦8,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="BIAB (Plain) - Short extensions (₦10,000)" /> Short extensions (₦10,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="BIAB (Plain) - Medium extensions (₦12,000)" /> Medium extensions (₦12,000)</label>
+
+            <div class="checkbox-group-title">Pedicure & Toe Set</div>
+            <label class="checkbox-item"><input type="checkbox" value="Basic pedicure (₦7,000)" /> Basic pedicure (₦7,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Toe Nails - Gel polish (₦2,000)" /> Gel polish (₦2,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Big toe fixing (₦3,000)" /> Big toe fixing (₦3,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="All toes fixing (₦4,000)" /> All toes fixing (₦4,000)</label>
+
+            <div class="checkbox-group-title">Add On Services</div>
+            <label class="checkbox-item"><input type="checkbox" value="Soak off - Acrylic (₦4,000)" /> Soak off - Acrylic (₦4,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Press on fixing (₦2,000)" /> Press on fixing (₦2,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Acrylic refill (₦5,000)" /> Acrylic refill (₦5,000)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Custom made press-ons (₦8,000 upward)" /> Custom made press-ons (₦8,000 upward)</label>
+            <label class="checkbox-item"><input type="checkbox" value="Home service (On request)" /> Home service (On request)</label>
+
+            <div class="checkbox-group-title">Training</div>
+            <label class="checkbox-item"><input type="checkbox" value="Training - 3 months (₦150,000)" /> 3 months training (₦150,000)</label>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookingDate">Preferred Date</label>
+            <input type="date" id="bookingDate" required />
+          </div>
+          <div class="form-group">
+            <label for="notes">Design Notes (Optional)</label>
+            <textarea id="notes" rows="1" placeholder="Color, shape, or design inspo..."></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Confirm & Send via WhatsApp</button>
+        <p id="formMessage" class="form-message"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer-content">
+      <div>
+        <h3>BEAUTE-DE-DAHNY</h3>
+        <p>38 Olatilewa Street, Surulere, Lagos</p>
+        <p>WhatsApp: <a href="https://wa.me/2349074256571" target="_blank" class="footer-link">+234 907 425 6571</a></p>
+      </div>
+      <p class="copyright">© 2026 Beaute-De-Dahny. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox">
+    <span class="close-lightbox" id="closeLightbox">×</span>
+    <img id="lightboxImg" src="" alt="Expanded nail art" />
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
